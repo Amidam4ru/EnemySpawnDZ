@@ -24,8 +24,7 @@ public class Spawner : MonoBehaviour
         {
             SpawnPoint spawnPoint = _spawnPoints[Random.Range(0, _spawnPoints.Length)];
             Enemy enemy = Instantiate(_enemyPrefab);
-            enemy.transform.rotation = spawnPoint.MoveDirection;
-            enemy.transform.position = spawnPoint.transform.position;
+            enemy.Initialization(spawnPoint.MoveDirection, spawnPoint.transform.position);
 
             yield return _delayTime;
         }
