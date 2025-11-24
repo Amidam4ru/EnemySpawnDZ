@@ -1,25 +1,31 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class Enemy : MonoBehaviour
 {
     [SerializeField] private float _speed;
+    [SerializeField] private float _colisionRadius = 0.3f;
 
-    private Vector3 _moveDirection;
+    private Target _target;
 
-    private void Awake()
-    {
-        _moveDirection = Vector3.zero;
-    }
+    public event UnityAction<Enemy> Dead;
 
     private void Update()
     {
-        Debug.Log(_moveDirection);
-        transform.Translate(_moveDirection * _speed * Time.deltaTime);
+        if (_target != null)
+        {
+            transform.position = Vector3.MoveTowards(transform.position, _target.transform.position, _speed * Time.deltaTime);
+
+            if (Vector3.Distance(transform.position, _target.transform.position) <= _colisionRadius)
+            {
+                Dead?.Invoke(this);
+            }
+        }
     }
 
-    public void Initialization(Vector3 moveDirection, Vector3 position)
+    public void Initialization(Target target, Vector3 position)
     {
-        _moveDirection = moveDirection;
+        _target = target;
         transform.position = position;
     }
 }
