@@ -4,14 +4,22 @@ public class Enemy : MonoBehaviour
 {
     [SerializeField] private float _speed;
 
-    private void Update()
+    private Vector3 _moveDirection;
+
+    private void Awake()
     {
-        transform.Translate(Vector3.forward * _speed * Time.deltaTime);
+        _moveDirection = Vector3.zero;
     }
 
-    public void Initialization(Quaternion rotation, Vector3 position)
+    private void Update()
     {
-        transform.rotation = rotation;
+        Debug.Log(_moveDirection);
+        transform.Translate(_moveDirection * _speed * Time.deltaTime);
+    }
+
+    public void Initialization(Vector3 moveDirection, Vector3 position)
+    {
+        _moveDirection = moveDirection;
         transform.position = position;
     }
 }

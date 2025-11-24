@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SpawnPoint : MonoBehaviour
 {
-    [SerializeField] private Quaternion _moveDirection;
+    [SerializeField] private Vector3 _moveDirection;
 
-    public Quaternion MoveDirection => _moveDirection;
+    public Vector3 MoveDirection => _moveDirection;
 }

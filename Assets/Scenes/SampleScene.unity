@@ -300,7 +300,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31da215719fef4d49bcafcee99ef8b5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
-  _moveDirection: {x: 0, y: -0.9238795, z: 0, w: 0.38268343}
+  _moveDirection: {x: -0.5, y: 0, z: 0.5}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -688,7 +688,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31da215719fef4d49bcafcee99ef8b5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
-  _moveDirection: {x: 0, y: -0.38268346, z: 0, w: 0.9238795}
+  _moveDirection: {x: 0.5, y: 0, z: -0.5}
 --- !u!1 &1638982418
 GameObject:
   m_ObjectHideFlags: 0
@@ -733,7 +733,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31da215719fef4d49bcafcee99ef8b5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
-  _moveDirection: {x: 0, y: 0.38268346, z: 0, w: 0.9238795}
+  _moveDirection: {x: 0.5, y: 0, z: 0.5}
 --- !u!1 &1921577186
 GameObject:
   m_ObjectHideFlags: 0
@@ -778,7 +778,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31da215719fef4d49bcafcee99ef8b5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
-  _moveDirection: {x: 0, y: 0.9238795, z: 0, w: 0.38268343}
+  _moveDirection: {x: -0.5, y: 0, z: -0.5}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
